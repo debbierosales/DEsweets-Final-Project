@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<!--
+    Name: Debbie Rosales
+    Date: December 2, 2026
+    Description: Contact and order form for DEsweets website.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEsweets - Contact</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>DEsweets</h1>
+        <h2>Homemade Desserts Made with Love</h2>
+    </header>
+
+    <nav id="nav_menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="current">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Contact Us</h2>
+
+            <p>Have a question or want to place an order?
+            We would love to hear from you!</p>
+
+            <p>Email:
+                <a href="mailto:desweets@example.com">
+                    desweets@example.com
+                </a>
+            </p>
+
+            <h2>Order Request Form</h2>
+
+            <form action="mailto:desweets@example.com"
+                  method="post" enctype="text/plain">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone">
+
+                <label for="dessert">Choose Your Dessert:</label>
+                <select id="dessert" name="dessert" required>
+                    <option value="">Select a dessert</option>
+                    <option>Marquesa</option>
+                    <option>Pistachio Marquesa</option>
+                    <option>Passion Fruit Pie</option>
+                    <option>Tres Leches</option>
+                    <option>Quesillo</option>
+                    <option>Oreo Ice Cream</option>
+                    <option>Chocolate Turron</option>
+                    <option>Nutella Turron</option>
+                    <option>Alfajores</option>
+                    <option>Orange Pound Cake</option>
+                </select>
+
+                <label for="date">Requested Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="message">Additional Information:</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+
+                <input type="submit" value="Send Order Request">
+                <input type="reset" value="Clear Form">
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DEsweets</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,274 @@
+
+/*
+    Name: Debbie Rosales
+    Date: December 2, 2026
+    Description: Main stylesheet for DEsweets website.
+*/
+
+/* Styles for the body */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #FFF8F0;
+    color: #543526;
+}
+
+/* Styles for the header */
+header {
+    background-color: #E8D5C4;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 300%;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+header h2 {
+    font-size: 120%;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* Styles for the navigation menu */
+#nav_menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: #543526;
+}
+
+#nav_menu ul li {
+    width: 20%;
+}
+
+#nav_menu ul li a {
+    display: block;
+    text-align: center;
+    padding: 15px 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+#nav_menu ul li a.current {
+    background-color: #8B5E3C;
+}
+
+#nav_menu ul li a:hover {
+    background-color: #8B5E3C;
+}
+
+/* Styles for the main content */
+main {
+    padding: 30px;
+}
+
+main h2 {
+    font-family: Georgia, serif;
+    color: #543526;
+    font-size: 180%;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+main li {
+    padding: 5px;
+}
+
+main img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+main a {
+    color: #8B5E3C;
+    font-weight: bold;
+}
+
+/* Styles for the footer */
+footer {
+    background-color: #543526;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    clear: both;
+}
+
+/* Media query for mobile devices */
+@media only screen and (max-width: 767px) {
+
+    body {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 220%;
+    }
+
+    #nav_menu ul {
+        flex-direction: column;
+    }
+
+    #nav_menu ul li {
+        width: 100%;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+
+/* Styles for the dessert menu table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #8B5E3C;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #543526;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #E8D5C4;
+}
+
+tbody tr:hover {
+    background-color: #F0E2D5;
+}
+
+
+/* Styles for the dessert gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery figure {
+    margin: 0;
+    padding: 15px;
+    background-color: #E8D5C4;
+    border-radius: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin: 0;
+}
+
+.gallery figcaption {
+    text-align: center;
+    font-weight: bold;
+    padding: 15px 0 5px;
+}
+
+/* Styles for the video */
+
+video {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* Responsive gallery */
+
+@media only screen and (max-width: 767px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media only screen and (max-width: 479px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* Styles for the contact form */
+
+form {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #E8D5C4;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #8B5E3C;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #543526;
+    color: white;
+    font-weight: bold;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #8B5E3C;
+}
+
+/* About Us image */
+main img[src="images/orangecake.jpg"] {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
